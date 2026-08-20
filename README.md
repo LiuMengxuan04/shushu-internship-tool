@@ -82,7 +82,7 @@ JD（岗位描述/招聘需求）：
 
 ## Star 趋势
 
-[![Star History Chart](https://api.star-history.com/svg?repos=LiuMengxuan04/shushu-internship-tool&type=Date)](https://www.star-history.com/#LiuMengxuan04/shushu-internship-tool&Date)
+[![Star History Chart](https://star-history.dera.page/svg?repos=LiuMengxuan04/shushu-internship-tool&type=Date)](https://star-history.dera.page/#LiuMengxuan04/shushu-internship-tool&type=Date)
 
 ## 安装本地脚本
 
