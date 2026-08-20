@@ -82,7 +82,7 @@ If you do not have a preference yet, write “Project preference / taste: none, 
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=LiuMengxuan04/shushu-internship-tool&type=Date)](https://www.star-history.com/#LiuMengxuan04/shushu-internship-tool&Date)
+[![Star History Chart](https://star-history.dera.page/svg?repos=LiuMengxuan04/shushu-internship-tool&type=Date)](https://star-history.dera.page/#LiuMengxuan04/shushu-internship-tool&type=Date)
 
 ## Install Local Scripts
 
